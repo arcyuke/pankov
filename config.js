@@ -1,0 +1,1 @@
+globalThis.quizConfig = {"server":"kkTC70cdAdvidmRakqMw2s2AMd54pZZ8FndQDOUnK3A","host":"eS5avEAZQO1en86fjyHBu4JnG9ZNPGPiaX4vCEr5Hmg","brokers":["wss://broker.hivemq.com:8884/mqtt","wss://broker.emqx.io:8084/mqtt"]};

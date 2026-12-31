@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#191039">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Кошачий переполох · Семейная викторина</title>
+  <link rel="stylesheet" href="./style.css">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; connect-src wss://broker.hivemq.com:8884 wss://broker.emqx.io:8084; base-uri 'none'; form-action 'none'">
+  <script src="./config.js" defer></script>
+  <script src="./nacl-fast.min.js" defer></script>
+  <script src="./mqtt.min.js" defer></script>
+  <script src="./live.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 42 42" width="38" height="38" aria-hidden="true">
+        <path fill="#fadb59" d="M4 23 3 6Q3 2 7 4L17 10Q22 9 25 10L35 4Q39 2 39 6L38 23Q38 37 21 37Q4 37 4 23"/>
+        <path stroke="#211447" stroke-width="4" stroke-linecap="round" d="M14 20v4m14-4v4"/>
+        <path stroke="#211447" stroke-width="2.5" stroke-linecap="round" fill="none" d="M18 28q3 3 6 0"/>
+      </svg>
+      <span>Семейная викторина</span>
+    </div>
+    <div id="status" role="status">Входим…</div>
+    <nav id="controls"></nav>
+  </header>
+  <main id="stage"><div class="loading">Загружаем игру…</div></main>
+  <dialog id="modal" aria-labelledby="modal-heading"></dialog>
+  <div id="notice" role="alert" hidden></div>
+  <noscript>Чтобы играть, включи JavaScript в браузере.</noscript>
+</body>
+</html>
